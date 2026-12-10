@@ -467,5 +467,5 @@ $(document).ready(function () {
         }
     });
 
-    getWeather(13.0827,80.2707,"Tenkasi","India");
+    getWeather(13.0827, 80.2707, "Chennai", "India");
 });
