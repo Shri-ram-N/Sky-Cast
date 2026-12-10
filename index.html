@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Weather Forecast</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+        <div class="app-container">
+            <header class="header">
+                <div>
+                    <h1>Sky Cast</h1>
+                    <p>Your daily weather companion</p>
+                </div>
+
+                <button id="locationBtn" class="location-btn"><span>◎</span> My Location</button>
+            </header>
+
+            <main>
+
+                <section class="search-section">
+                    <div class="search-box">
+                        <span class="search-icon">⌕</span>
+                        <input type="search" id="cityInput" placeholder="Search for a city...">
+                        <button id="searchBtn">Search</button>
+                    </div>
+
+                    <div id="suggestions" class="suggestions"></div>
+                </section>
+
+                <div id="status" class="status"></div>
+
+                <section id="weatherSection" class="weather-content hidden">
+
+                    <div class="location-heading">
+                        <div>
+                            <h2 id="cityName">Chennai</h2>
+                            <p id="countryName">India</p>
+                        </div>
+
+                        <p id="currentDate"></p>
+                    </div>
+
+                    <div class="current-weather">
+
+                        <div class="temperature-section">
+                            <div id="weatherIcon" class="weather-icon">☀️</div>
+
+                            <div>
+                                <h1>
+                                    <span id="temperature">--</span><sup>°C</sup>
+                                </h1>
+                                <p id="weatherDescription">Loading...</p>
+                            </div>
+                        </div>
+
+                        <div class="weather-details">
+
+                            <div class="detail-item">
+                                <span>Feels Like</span>
+                                <strong id="feelsLike">--°C</strong>
+                            </div>
+
+                            <div class="detail-item">
+                                <span>Humidity</span>
+                                <strong id="humidity">--%</strong>
+                            </div>
+
+                            <div class="detail-item">
+                                <span>Wind Speed</span>
+                                <strong id="windSpeed">-- km/h</strong>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <section class="sun-section">
+                        <div class="sun-card">
+                            <span>🌅</span>
+                            <div>
+                                <p>Sunrise</p>
+                                <strong id="sunrise">--:--</strong>
+                            </div>
+                        </div>
+
+                        <div class="sun-card">
+                            <span>🌇</span>
+                            <div>
+                                <p>Sunset</p>
+                                <strong id="sunset">--:--</strong>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="forecast-section">
+                        <div class="section-heading">
+                            <div>
+                                <h2>7-Day Forecast</h2>
+                                <p>Weather outlook for the upcoming days</p>
+                            </div>
+                        </div>
+
+                        <div id="forecastContainer" class="forecast-container">
+                        </div>
+                    </section>
+
+                </section>
+
+            </main>
+
+            <div id="hourlyModal" class="hourly-modal hidden">
+
+                <div class="hourly-modal-content">
+                    <div class="modal-header">
+                        <div>
+                            <h2 id="modalCity">Chennai</h2>
+                            <p id="modalDate">Hourly weather forecast</p>
+                        </div>
+                        <button id="closeModal" class="close-modal">&times;</button>
+                    </div>
+                    <div class="hourly-summary">
+                        <p>24-Hour Weather Forecast</p>
+                        <span>Weather conditions throughout the selected day</span>
+                    </div>
+                    <div id="hourlyContainer" class="hourly-container">
+                    </div>
+                </div>
+            </div>
+
+            <footer><p>Weather data</p></footer>
+        </div>
+    </body>
+</html>
